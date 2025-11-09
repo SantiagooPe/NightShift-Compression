@@ -1,0 +1,28 @@
+{
+  "name": "nightshift-compression",
+  "version": "1.0.0",
+  "description": "A reversible binary folding compression codec invented during sleep.",
+  "main": "index.js",
+  "type": "module",
+  "keywords": [
+    "compression",
+    "codec",
+    "binary",
+    "lossless",
+    "rle",
+    "sparse",
+    "folding",
+    "algorithm",
+    "dream",
+    "oniric"
+  ],
+  "author": "Santiago Pedraza",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SantiagooPe/NightShift-Compression.git"
+  },
+  "scripts": {
+    "test": "node test/benchmark.js"
+  }
+}
